@@ -45,11 +45,16 @@ A short, human-readable, machine-read-friendly label for this project. Must be u
 **project.xxx.description**  
 A human-readable description of this project.
 
-## Other properties
+## Namespace properties
 
-**id_namespace**  
+**namespace.id**  
 A CFDE-cleared identifier representing the top-level data space.
 
+**namespace.abbreviation**  
+A very short display label for this namespace. Should not exceed 10 characters and can only contain 0-9, a-z, A-Z and underscore ("_").
 
+**namespace.name**  
+A short, human-readable, machine-read-friendly label for this namespace.
 
-
+**namespace.description**  
+A human-readable description of this namespace.
