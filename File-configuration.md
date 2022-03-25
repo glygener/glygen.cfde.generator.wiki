@@ -1,7 +1,7 @@
 The configuration file is used to control how information is extracted from a file and how this information is put into the tsv files. For each file a row in the CSV file is required with the following columns:
 
 **generation_type** (required)  
-Controls how the generator extracts information from the file. Currently only "glygen_data" is supported which refers to CSV files in the [GlyGen data portal](https://data.glygen.org).
+Controls how the generator extracts information from the file. There is a limited number of [Generation Types](Generation-type) available.
 
 **file_url** (required)  
 URL to the actual CSV file.
@@ -28,12 +28,12 @@ An [EDAM CV term ID](https://www.ebi.ac.uk/ols/ontologies/edam/terms?iri=http%3A
 [MIME type ](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types) of this file.
 
 **protein** (optional)  
-Identifies how to find the UniProtKB protein ID. Allowed value is the label of the column header for the protein column (e.g., uniprotkb_canonical_ac).
+[Column definition](Column-definition) that defines how to get the UniProtKB accession number.
 
 **gene** (optional)  
 Identifies how to find the Ensembl gene ID. Possible values are
 * Name of the column that contains the gene information (e.g., gene) in Ensembl ID
-* Name of the column that contains the gene information and the mapping file that contains the mapping to Ensembl ID (e.g., file:gene:gene2Ensembl.csv). The file is a two column CSV file with the first column being column values from the data CSV and the second Ensembl IDs. 
+* Column name and mapping file that provides gene information in Ensembl ID (e.g., file:gene:gene2Ensembl.csv). The file is a two column CSV file with the first column being column values from the data CSV and the second Ensembl IDs. 
 
 **glycan** (optional)  
 Identifies how to find the Ensembl gene ID. Allowed value is the label of the column header for the protein column (e.g., glytoucan_ac).
