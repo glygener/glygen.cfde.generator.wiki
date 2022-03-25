@@ -1,0 +1,21 @@
+The generation type used in the [file configuration](File-configuration) defines how a file is processed and how duplicated information is handled.
+
+## glygen_protein_data
+The file is expected to be a CSV file with protein centric information. The metadata information in the [file configuration](File-configuration) has to be provided as:
+* protein - mandatory
+* gene - mandatory
+* glycan - optional
+* disease - optional
+* anatomy - optional
+* species - mandatory
+Missing one of the mandatory columns will result into an error and stop of the program. If multiple rows are present for the same protein all metadata (e.g. glycan, disease, anatomy) will be added to the same protein entry which will create a single collection object in the CFDE data structure. Duplicated values for glycan, disease or anatomy will be ignored.
+
+## glygen_glycan_data
+The file is expected to be a CSV file with glycan centric information. The metadata information in the [file configuration](File-configuration) has to be provided as:
+* protein - optional (if provided gene information has to be provided as well)
+* gene - optional (if provided protein information has to be provided as well)
+* glycan - mandatory
+* disease - optional
+* anatomy - optional
+* species - optional
+Missing the glycan column will result into an error and stop of the program. If multiple rows are present for the same glycan all metadata (e.g. protein, gene, disease, species, anatomy) will be added to the same glycan entry which will create a single collection object in the CFDE data structure. Duplicated values for protein, species, disease or anatomy will be ignored.
