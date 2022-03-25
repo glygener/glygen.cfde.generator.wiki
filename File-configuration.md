@@ -31,27 +31,16 @@ An [EDAM CV term ID](https://www.ebi.ac.uk/ols/ontologies/edam/terms?iri=http%3A
 [Column definition](Column-definition) that defines how to get the UniProtKB accession number.
 
 **gene** (optional)  
-Identifies how to find the Ensembl gene ID. Possible values are
-* Name of the column that contains the gene information (e.g., gene) in Ensembl ID
-* Column name and mapping file that provides gene information in Ensembl ID (e.g., file:gene:gene2Ensembl.csv). The file is a two column CSV file with the first column being column values from the data CSV and the second Ensembl IDs. 
+[Column definition](Column-definition) that defines how to get the Ensembl gene ID. 
 
 **glycan** (optional)  
-Identifies how to find the Ensembl gene ID. Allowed value is the label of the column header for the protein column (e.g., glytoucan_ac).
+[Column definition](Column-definition) that defines how to get the GlyTouCan accession.
 
 **disease** (optional)  
-Identifies how to find the disease information. Possible values are
-* DOID (e.g., DOID:8778) if all information in the file is associated with the disease
-* Name of the column that contains the disease information (e.g., disease) in DOID
-* Name of the column that contains the disease information and the mapping file that contains the mapping to DOID (e.g., file:disease:disease_name2DOID.csv). The file is a two column CSV file with the first column being column values from the data CSV and the second DOIDs. 
+[Column definition](Column-definition) that defines how to get the DOID of the disease. 
 
 **anatomy** (optional)  
-Identifies how to find the anatomy information (e.g. tissue, cell type). Possible values are
-* Uberon ID (e.g., UBERON:0006956) if all information in the file is associated with the anatomy
-* Name of the column that contains the anatomy information (e.g., tissue) in Uberon ID
-* Name of the column that contains the anatomy information and the mapping file that contains the mapping to UBERON ID (e.g., file:tissue:tisue2Uberon.csv). The file is a two column CSV file with the first column being column values from the data CSV and the second Uberon IDs. 
+[Column definition](Column-definition) that defines how to get the UBERON ID for the anatomical term.
 
 **species** (optional)  
-Identifies how to find the species information. Possible values are
-* NCBI taxonmy ID (e.g., NCBI:txid9606) if all information in the file is associated with the species
-* Name of the column that contains the species information (e.g., species) in NCBI taxonmy ID (e.g., NCBI:txid9606)
-* Name of the column that contains the species information and the mapping file that contains the mapping to NCBI taxonmy ID (e.g., file:species:species2NCBI.csv). The file is a two column CSV file with the first column being column values from the data CSV and the second NCBI Taxonomy IDs. 
+[Column definition](Column-definition) that defines how to get the NCBI taxonomy ID. 
