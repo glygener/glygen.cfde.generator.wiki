@@ -1,3 +1,5 @@
+# GlyGen CFDE C2M2 data model generator
+
 ## Purpose
 This program is a maven/java project with the aim to generate the files needed to upload the GlyGen data to the CFDE data portal. This files have to follow the [C2M2 specification](https://docs.nih-cfde.org/en/latest/c2m2/draft-C2M2_specification/). The Java program will download the GlyGen files according to the [File configuration](File-configuration) and generate the corresponding TSV files.
 
