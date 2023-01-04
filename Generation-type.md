@@ -7,7 +7,8 @@ The file is expected to be a CSV file with protein centric information. The meta
 * glycan - optional
 * disease - optional
 * anatomy - optional
-* species - mandatory  
+* species - mandatory
+
 Missing one of the mandatory columns will result into an error and stop of the program. If multiple rows are present for the same protein all metadata (e.g. glycan, disease, anatomy) will be added to the same protein entry which will create a single collection object in the CFDE data structure. Duplicated values for glycan, disease or anatomy will be ignored.
 
 ## glygen_protein_no_gene_data
@@ -17,7 +18,8 @@ The file is expected to be a CSV file with protein centric information. However,
 * glycan - optional
 * disease - optional
 * anatomy - optional
-* species - mandatory  
+* species - mandatory
+
 Missing one of the mandatory columns will result into an error and stop of the program. If multiple rows are present for the same protein all metadata (e.g. glycan, disease, anatomy) will be added to the same protein entry which will create a single collection object in the CFDE data structure. Duplicated values for glycan, disease or anatomy will be ignored.
 
 ## glygen_glycan_data
@@ -27,5 +29,6 @@ The file is expected to be a CSV file with glycan centric information. The metad
 * glycan - mandatory
 * disease - optional
 * anatomy - optional
-* species - optional  
+* species - optional
+
 Missing the glycan column will result into an error and stop of the program. If multiple rows are present for the same glycan all metadata (e.g. protein, gene, disease, species, anatomy) will be added to the same glycan entry which will create a single collection object in the CFDE data structure. Duplicated values for protein, species, disease or anatomy will be ignored.
